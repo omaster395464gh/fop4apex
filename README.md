@@ -50,7 +50,7 @@ org.apache.tomcat.util.http.Parameters.level = ALL
 de.pdv.apex.level = ALL
 ```
 
-### Deploy to tomcat 9.x (IntelliJ / Netbeans) / Jetty 10.x
+### Deploy to tomcat 10.1.x (IntelliJ / Netbeans) / Jetty 11.x
 
 Run http://localhost:port/
 
